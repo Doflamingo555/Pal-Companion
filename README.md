@@ -14,7 +14,7 @@ Download the latest Android APK from the GitHub Releases page->Assets:
 
 **Latest Release:**
 
-
+https://github.com/Doflamingo555/Pal-Companion/releases/tag/v1.0.0
 
 ---
 
